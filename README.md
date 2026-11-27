@@ -4,6 +4,8 @@ A modernized fork of [`ju1ce/Simple-OpenVR-Bridge-Driver` (`hip-locomotion` bran
 
 > [!NOTE]
 > ### AI-Assisted Development Disclaimer
+>I'm sorry for everyone's code I touched with AI I just wanted hip locomotion that wasn't scuffed, supported OpenXR, and I had a subsciption to Antigravity. Minimal testing was done on a Q3, I loaded VRChat, Compound, and Bonelabs just to make it worked with OpenVR and XR
+> 
 > Significant portions of this modernized v2.x fork — including the OpenVR `IVRDriverInput` hook driver (`driver_00hiplocomotion`), the OpenXR implicit API layer (`XR_APILAYER_HIPLOCOMOTION_redirect`), the DirectX 11 + Dear ImGui SteamVR Dashboard Tab UI, the gimbal-lock-free calibration math, the Inno Setup installer, and the automated unit/integration test suite — were developed with AI assistance using **Google Gemini 4** (via **Google Antigravity**).
 >
 > While all components compile cleanly and pass automated unit and mock-runtime integration tests, VR runtimes, drivers, and headsets vary widely across setups. Please review the code, test carefully on your hardware, and report any issues you encounter.
