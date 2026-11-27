@@ -1,0 +1,28 @@
+name: Build, Test, and Package Installer
+
+on:
+  push:
+    branches: [ main, hip-locomotion ]
+  pull_request:
+    branches: [ main, hip-locomotion ]
+  workflow_dispatch:
+
+jobs:
+  build-windows:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Build Release x64, run tests, and package Inno Setup installer
+        shell: pwsh
+        run: |
+          .\installer\build_installer.ps1
+
+      - name: Upload Windows Installer artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: HipLocomotionVR-Setup-Windows-x64
+          path: dist/HipLocomotionVR-Setup-*.exe

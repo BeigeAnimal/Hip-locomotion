@@ -1,0 +1,6 @@
+{
+  "driver_00hiplocomotion": {
+    "enable": true,
+    "loadPriority": 1000
+  }
+}

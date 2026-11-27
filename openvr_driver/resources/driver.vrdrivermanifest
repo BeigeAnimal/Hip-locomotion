@@ -1,0 +1,7 @@
+{
+  "alwaysActivate": true,
+  "name": "00hiplocomotion",
+  "directory": "",
+  "resourceOnly": false,
+  "loadPriority": 100
+}

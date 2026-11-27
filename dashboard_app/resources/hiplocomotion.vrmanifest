@@ -1,0 +1,18 @@
+{
+  "source": "builtin",
+  "applications": [
+    {
+      "app_key": "hiplocomotion.vr.overlay",
+      "launch_type": "binary",
+      "binary_path_windows": "../HipLocomotionApp.exe",
+      "arguments": "--steamvr",
+      "is_dashboard_overlay": true,
+      "strings": {
+        "en_us": {
+          "name": "Hip Locomotion VR",
+          "description": "Hip-oriented locomotion for OpenVR and OpenXR with SteamVR Dashboard tracker selection and role preview"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "file_format_version": "1.0.0",
+  "api_layer": {
+    "name": "XR_APILAYER_HIPLOCOMOTION_redirect",
+    "library_path": ".\\XR_APILAYER_HIPLOCOMOTION_redirect.dll",
+    "api_version": "1.0",
+    "implementation_version": "1",
+    "description": "Hip Locomotion VR - Redirects OpenXR movement thumbstick and trackpad input to hip tracker orientation",
+    "disable_environment": "DISABLE_HIPLOCOMOTION_OPENXR_LAYER"
+  }
+}
